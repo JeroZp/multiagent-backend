@@ -138,7 +138,7 @@ Body:
   "domain": "example",
   "brief": {}
 }
-
+```
 ---
 
 ## Recibir Artefacto (callback agentes)
